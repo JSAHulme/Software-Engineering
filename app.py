@@ -38,7 +38,9 @@ elif page == "Add Project":
 
     st.header("Add New Project")
 
-    project_name = st.text_input(
+    project_name = st.text_input("Project Name")
+
+    budget = st.number_input(
         "Project Budget (£)",
         min_value=0
     )
