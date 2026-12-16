@@ -1,4 +1,4 @@
-import strealit as st
+import streamlit as st
 st.set_page_config(
     page_title="Capital Project Tracker",
     page_icon= "add icon",
