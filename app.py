@@ -15,7 +15,7 @@ st.write(
 st.sidebar.title("Navigation")
 
 page = st.sidebar.radio(
-    "Select a page"
+    "Select a page",
     ["Dashboard", "Projects", "Add Project"]
 )
 
